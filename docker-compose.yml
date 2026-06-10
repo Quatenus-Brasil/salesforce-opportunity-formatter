@@ -1,0 +1,7 @@
+services:
+  salesforce-opportunity-formatter:
+    build: .
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+      - ./data:/app/data
